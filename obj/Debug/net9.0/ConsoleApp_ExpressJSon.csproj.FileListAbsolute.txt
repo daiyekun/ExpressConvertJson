@@ -1,0 +1,17 @@
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\bin\Debug\net9.0\ConsoleApp_ExpressJSon.exe
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\bin\Debug\net9.0\ConsoleApp_ExpressJSon.deps.json
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\bin\Debug\net9.0\ConsoleApp_ExpressJSon.runtimeconfig.json
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\bin\Debug\net9.0\ConsoleApp_ExpressJSon.dll
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\bin\Debug\net9.0\ConsoleApp_ExpressJSon.pdb
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\bin\Debug\net9.0\Serialize.Linq.dll
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ConsoleApp_ExpressJSon.csproj.AssemblyReference.cache
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ConsoleApp_ExpressJSon.GeneratedMSBuildEditorConfig.editorconfig
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ConsoleApp_ExpressJSon.AssemblyInfoInputs.cache
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ConsoleApp_ExpressJSon.AssemblyInfo.cs
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ConsoleApp_ExpressJSon.csproj.CoreCompileInputs.cache
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ConsoleA.C203415C.Up2Date
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ConsoleApp_ExpressJSon.dll
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\refint\ConsoleApp_ExpressJSon.dll
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ConsoleApp_ExpressJSon.pdb
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ConsoleApp_ExpressJSon.genruntimeconfig.cache
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ref\ConsoleApp_ExpressJSon.dll
