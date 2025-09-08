@@ -27,25 +27,6 @@ namespace ConsoleApp_ExpressJSon.System.text.Jsontool
         public ExpressionDto? Body { get; set; }    // Lambda
         public List<ExpressionDto>? Expressions { get; set; } // Block（本例未实现）
 
-        public override Type Type
-        {
-            get
-            {
-                if (TypeName == null)
-                {
-                    throw new InvalidOperationException("TypeName 未设置");
-                }
-
-                // 通过 TypeName 获取 Type 对象
-                var type = Type.GetType(TypeName);
-                if (type == null)
-                {
-                    throw new InvalidOperationException($"无法找到类型 {TypeName}");
-                }
-
-                return type;
-            }
-        }
     }
 
     public class ParameterDto

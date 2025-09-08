@@ -15,3 +15,4 @@ D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\refint\Con
 D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ConsoleApp_ExpressJSon.pdb
 D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ConsoleApp_ExpressJSon.genruntimeconfig.cache
 D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ref\ConsoleApp_ExpressJSon.dll
+D:\woocodetest\ExpressionJSon\ConsoleApp_ExpressJSon\obj\Debug\net9.0\ConsoleApp_ExpressJSon.sourcelink.json
