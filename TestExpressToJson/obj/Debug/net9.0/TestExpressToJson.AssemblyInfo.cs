@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TestExpressToJson")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e814ede86336cae2556ebdfb6a55d6b6bc966c4c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b2d1c7c3b371c29603091980059d4a5f43d35967")]
 [assembly: System.Reflection.AssemblyProductAttribute("TestExpressToJson")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TestExpressToJson")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
