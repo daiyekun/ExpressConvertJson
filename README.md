@@ -135,3 +135,5 @@ namespace TestExpressToJson
 }
 
 最终封装一个类库Game.ExpressJson.Common 供大家调用。未来兼容更多版本类库使用版本netstandard2.1 。可以应用到netstandard2.1 .net5+
+
+可以直接nuget搜索 "Dev.ExpressJson" .因为已经发布成nuget包了
