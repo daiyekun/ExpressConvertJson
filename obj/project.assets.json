@@ -27,17 +27,17 @@
           "buildTransitive/net8.0/System.Text.Json.targets": {}
         }
       },
-      "Game.ExpressJson.Common/1.0.0": {
+      "Dev.ExpressJson/1.0.0": {
         "type": "project",
         "framework": ".NETStandard,Version=v2.1",
         "dependencies": {
           "System.Text.Json": "9.0.8"
         },
         "compile": {
-          "bin/placeholder/Game.ExpressJson.Common.dll": {}
+          "bin/placeholder/Dev.ExpressJson.dll": {}
         },
         "runtime": {
-          "bin/placeholder/Game.ExpressJson.Common.dll": {}
+          "bin/placeholder/Dev.ExpressJson.dll": {}
         }
       }
     }
@@ -135,7 +135,7 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "Game.ExpressJson.Common/1.0.0": {
+    "Dev.ExpressJson/1.0.0": {
       "type": "project",
       "path": "../Game.ExpressJson.Common/Game.ExpressJson.Common.csproj",
       "msbuildProject": "../Game.ExpressJson.Common/Game.ExpressJson.Common.csproj"
@@ -143,7 +143,7 @@
   },
   "projectFileDependencyGroups": {
     "net9.0": [
-      "Game.ExpressJson.Common >= 1.0.0",
+      "Dev.ExpressJson >= 1.0.0",
       "Serialize.Linq >= 4.0.167"
     ]
   },
@@ -225,13 +225,5 @@
         "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1900",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "获取包漏洞数据时出错: 无法加载源 https://api.nuget.org/v3/index.json 的服务索引。"
-    }
-  ]
+  }
 }

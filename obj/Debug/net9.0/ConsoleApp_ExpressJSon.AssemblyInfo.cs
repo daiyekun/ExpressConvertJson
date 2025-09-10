@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConsoleApp_ExpressJSon")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c7c07ddccb0876643ad08fd769f8c9d81f57ae7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ae18c5427eab2b97ba0465714dbdf5a532ec8fce")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConsoleApp_ExpressJSon")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConsoleApp_ExpressJSon")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

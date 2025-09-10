@@ -83,7 +83,7 @@
       "version": "1.0.0",
       "restore": {
         "projectUniqueName": "D:\\woocodetest\\ExpressionJSon\\Game.ExpressJson.Common\\Game.ExpressJson.Common.csproj",
-        "projectName": "Game.ExpressJson.Common",
+        "projectName": "Dev.ExpressJson",
         "projectPath": "D:\\woocodetest\\ExpressionJSon\\Game.ExpressJson.Common\\Game.ExpressJson.Common.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
         "outputPath": "D:\\woocodetest\\ExpressionJSon\\Game.ExpressJson.Common\\obj\\",
