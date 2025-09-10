@@ -1,0 +1,568 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Game.ExpressJson.Common</name>
+    </assembly>
+    <members>
+        <member name="T:Game.ExpressJson.Common.Core.DtoToExpressionConverter">
+            <summary>
+            DTO 树 → Expression 树（NETStandard2.1 全节点覆盖）
+            </summary>
+        </member>
+        <member name="T:Game.ExpressJson.Common.Core.ExpressionJsonConverter">
+            <summary>
+            对外 Expression转化成Json
+            </summary>
+        </member>
+        <member name="M:Game.ExpressJson.Common.Core.ExpressionJsonConverter.ToJson(System.Linq.Expressions.Expression)">
+            <summary>
+            表达式转化成json
+            </summary>
+            <param name="node"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Game.ExpressJson.Common.Core.ExpressionJsonConverter.FromJson(System.String)">
+            <summary>
+            json转化成表达式
+            </summary>
+            <param name="json"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Game.ExpressJson.Common.Core.ExpressionJsonConverter.FromJson``1(System.String)">
+            <summary>
+            转化成对于委托函数
+            </summary>
+            <typeparam name="TDelegate"></typeparam>
+            <param name="json"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Game.ExpressJson.Common.Core.PolymorphicConverter">
+            <summary>
+            自定义json系列化器
+            </summary>
+        </member>
+        <member name="T:Game.ExpressJson.Common.Core.TypeResolver">
+            <summary>
+            类型换成器 用来提升性能
+            </summary>
+        </member>
+        <member name="T:Game.ExpressJson.Common.Dto.CallDto">
+            <summary>
+            方法调用节点 DTO（实例/静态/泛型均适用）
+            </summary>
+        </member>
+        <member name="P:Game.ExpressJson.Common.Dto.CallDto.Object">
+            <summary>
+            实例对象；静态方法时为 null
+            </summary>
+        </member>
+        <member name="P:Game.ExpressJson.Common.Dto.CallDto.MethodName">
+            <summary>
+            方法名称（不含泛型参数标注）
+            </summary>
+        </member>
+        <member name="P:Game.ExpressJson.Common.Dto.CallDto.DeclaringType">
+            <summary>
+            声明类型 FullName，用于快速定位所在类型
+            </summary>
+        </member>
+        <member name="P:Game.ExpressJson.Common.Dto.CallDto.MethodSig">
+            <summary>
+            方法签名（MethodInfo.ToString()），可唯一匹配重载
+            </summary>
+        </member>
+        <member name="P:Game.ExpressJson.Common.Dto.CallDto.Arguments">
+            <summary>
+            实参表达式列表
+            </summary>
+        </member>
+        <member name="P:Game.ExpressJson.Common.Dto.CallDto.GenericArgs">
+            <summary>
+            泛型方法实参类型 FullName 列表；非泛型方法时为 null
+            </summary>
+        </member>
+        <member name="T:Game.ExpressJson.Common.Dto.ConstantDto">
+            <summary>
+            常量节点 DTO
+            </summary>
+        </member>
+        <member name="P:Game.ExpressJson.Common.Dto.ConstantDto.Value">
+            <summary>
+            存储原始值；JsonSerializer 会自动处理基元类型、string、null、枚举、数组等。
+            对非基元类型（如闭包对象）会序列化为 JsonElement，反序列化时再根据 TypeName 还原。
+            </summary>
+        </member>
+        <member name="P:Game.ExpressJson.Common.Dto.ExpressionDto.NodeType">
+            <summary>
+            节点类型
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Add">
+            <summary>
+            A node that represents arithmetic addition without overflow checking.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.AddChecked">
+            <summary>
+            A node that represents arithmetic addition with overflow checking.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.And">
+            <summary>
+            A node that represents a bitwise AND operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.AndAlso">
+            <summary>
+            A node that represents a short-circuiting conditional AND operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.ArrayLength">
+            <summary>
+            A node that represents getting the length of a one-dimensional array.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.ArrayIndex">
+            <summary>
+            A node that represents indexing into a one-dimensional array.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Call">
+            <summary>
+            A node that represents a method call.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Coalesce">
+            <summary>
+            A node that represents a null coalescing operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Conditional">
+            <summary>
+            A node that represents a conditional operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Constant">
+            <summary>
+            A node that represents an expression that has a constant value.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Convert">
+            <summary>
+            A node that represents a cast or conversion operation. If the operation is a numeric conversion, it overflows silently if the converted value does not fit the target type.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.ConvertChecked">
+            <summary>
+            A node that represents a cast or conversion operation. If the operation is a numeric conversion, an exception is thrown if the converted value does not fit the target type.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Divide">
+            <summary>
+            A node that represents arithmetic division.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Equal">
+            <summary>
+            A node that represents an equality comparison.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.ExclusiveOr">
+            <summary>
+            A node that represents a bitwise XOR operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.GreaterThan">
+            <summary>
+            A node that represents a "greater than" numeric comparison.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.GreaterThanOrEqual">
+            <summary>
+            A node that represents a "greater than or equal" numeric comparison.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Invoke">
+            <summary>
+            A node that represents applying a delegate or lambda expression to a list of argument expressions.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Lambda">
+            <summary>
+            A node that represents a lambda expression.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.LeftShift">
+            <summary>
+            A node that represents a bitwise left-shift operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.LessThan">
+            <summary>
+            A node that represents a "less than" numeric comparison.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.LessThanOrEqual">
+            <summary>
+            A node that represents a "less than or equal" numeric comparison.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.ListInit">
+            <summary>
+            A node that represents creating a new IEnumerable object and initializing it from a list of elements.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.MemberAccess">
+            <summary>
+            A node that represents reading from a field or property.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.MemberInit">
+            <summary>
+            A node that represents creating a new object and initializing one or more of its members.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Modulo">
+            <summary>
+            A node that represents an arithmetic remainder operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Multiply">
+            <summary>
+            A node that represents arithmetic multiplication without overflow checking.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.MultiplyChecked">
+            <summary>
+            A node that represents arithmetic multiplication with overflow checking.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Negate">
+            <summary>
+            A node that represents an arithmetic negation operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.UnaryPlus">
+            <summary>
+            A node that represents a unary plus operation. The result of a predefined unary plus operation is simply the value of the operand, but user-defined implementations may have non-trivial results.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.NegateChecked">
+            <summary>
+            A node that represents an arithmetic negation operation that has overflow checking.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.New">
+            <summary>
+            A node that represents calling a constructor to create a new object.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.NewArrayInit">
+            <summary>
+            A node that represents creating a new one-dimensional array and initializing it from a list of elements.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.NewArrayBounds">
+            <summary>
+            A node that represents creating a new array where the bounds for each dimension are specified.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Not">
+            <summary>
+            A node that represents a bitwise complement operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.NotEqual">
+            <summary>
+            A node that represents an inequality comparison.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Or">
+            <summary>
+            A node that represents a bitwise OR operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.OrElse">
+            <summary>
+            A node that represents a short-circuiting conditional OR operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Parameter">
+            <summary>
+            A node that represents a reference to a parameter or variable defined in the context of the expression.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Power">
+            <summary>
+            A node that represents raising a number to a power.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Quote">
+            <summary>
+            A node that represents an expression that has a constant value of type Expression. A Quote node can contain references to parameters defined in the context of the expression it represents.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.RightShift">
+            <summary>
+            A node that represents a bitwise right-shift operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Subtract">
+            <summary>
+            A node that represents arithmetic subtraction without overflow checking.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.SubtractChecked">
+            <summary>
+            A node that represents arithmetic subtraction with overflow checking.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.TypeAs">
+            <summary>
+            A node that represents an explicit reference or boxing conversion where null reference (Nothing in Visual Basic) is supplied if the conversion fails.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.TypeIs">
+            <summary>
+            A node that represents a type test.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Assign">
+            <summary>
+            A node that represents an assignment.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Block">
+            <summary>
+            A node that represents a block of expressions.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.DebugInfo">
+            <summary>
+            A node that represents a debugging information.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Decrement">
+            <summary>
+            A node that represents a unary decrement.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Dynamic">
+            <summary>
+            A node that represents a dynamic operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Default">
+            <summary>
+            A node that represents a default value.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Extension">
+            <summary>
+            A node that represents an extension expression.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Goto">
+            <summary>
+            A node that represents a goto.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Increment">
+            <summary>
+            A node that represents a unary increment.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Index">
+            <summary>
+            A node that represents an index operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Label">
+            <summary>
+            A node that represents a label.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.RuntimeVariables">
+            <summary>
+            A node that represents a list of runtime variables.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Loop">
+            <summary>
+            A node that represents a loop.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Switch">
+            <summary>
+            A node that represents a switch operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Throw">
+            <summary>
+            A node that represents a throwing of an exception.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Try">
+            <summary>
+            A node that represents a try-catch expression.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.Unbox">
+            <summary>
+            A node that represents an unbox value type operation.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.AddAssign">
+            <summary>
+            A node that represents an arithmetic addition compound assignment without overflow checking.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.AndAssign">
+            <summary>
+            A node that represents a bitwise AND compound assignment.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.DivideAssign">
+            <summary>
+            A node that represents an arithmetic division compound assignment .
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.ExclusiveOrAssign">
+            <summary>
+            A node that represents a bitwise XOR compound assignment.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.LeftShiftAssign">
+            <summary>
+            A node that represents a bitwise left-shift compound assignment.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.ModuloAssign">
+            <summary>
+            A node that represents an arithmetic remainder compound assignment.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.MultiplyAssign">
+            <summary>
+            A node that represents arithmetic multiplication compound assignment without overflow checking.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.OrAssign">
+            <summary>
+            A node that represents a bitwise OR compound assignment.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.PowerAssign">
+            <summary>
+            A node that represents raising a number to a power compound assignment.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.RightShiftAssign">
+            <summary>
+            A node that represents a bitwise right-shift compound assignment.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.SubtractAssign">
+            <summary>
+            A node that represents arithmetic subtraction compound assignment without overflow checking.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.AddAssignChecked">
+            <summary>
+            A node that represents an arithmetic addition compound assignment with overflow checking.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.MultiplyAssignChecked">
+            <summary>
+            A node that represents arithmetic multiplication compound assignment with overflow checking.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.SubtractAssignChecked">
+            <summary>
+            A node that represents arithmetic subtraction compound assignment with overflow checking.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.PreIncrementAssign">
+            <summary>
+            A node that represents an unary prefix increment.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.PreDecrementAssign">
+            <summary>
+            A node that represents an unary prefix decrement.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.PostIncrementAssign">
+            <summary>
+            A node that represents an unary postfix increment.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.PostDecrementAssign">
+            <summary>
+            A node that represents an unary postfix decrement.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.TypeEqual">
+            <summary>
+            A node that represents an exact type test.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.OnesComplement">
+            <summary>
+            A node that represents a ones complement.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.IsTrue">
+            <summary>
+            A node that represents a true condition value.
+            </summary>
+        </member>
+        <member name="F:Game.ExpressJson.Common.Dto.NodeType.IsFalse">
+            <summary>
+            A node that represents a false condition value.
+            </summary>
+        </member>
+        <member name="T:Game.ExpressJson.Common.Dto.ListBindingDto">
+            <summary>
+            ListBind 成员绑定 DTO（对应 MemberListBinding）
+            </summary>
+        </member>
+        <member name="M:Game.ExpressJson.Common.Dto.ListBindingDto.#ctor(System.String,System.Collections.Generic.IList{Game.ExpressJson.Common.Dto.ElementInitDto})">
+            <summary>
+            
+            </summary>
+            <param name="memberName"></param>
+            <param name="initializers"></param>
+        </member>
+        <member name="P:Game.ExpressJson.Common.Dto.ListBindingDto.MemberName">
+            <summary>
+            目标成员名称（一般为 List&lt;T&gt; 类型的属性）
+            </summary>
+        </member>
+        <member name="P:Game.ExpressJson.Common.Dto.ListBindingDto.Initializers">
+            <summary>
+            元素初始化列表（每个元素对应一次 Add/AddRange 调用）
+            </summary>
+        </member>
+        <member name="T:Game.ExpressJson.Common.Dto.CatchDto">
+            <summary>
+            try/catch 中的单个 catch 子句 DTO
+            </summary>
+        </member>
+        <member name="P:Game.ExpressJson.Common.Dto.CatchDto.TestTypeName">
+            <summary>
+            捕获异常类型 FullName；为 null 时表示 catch all
+            </summary>
+        </member>
+        <member name="P:Game.ExpressJson.Common.Dto.CatchDto.Variable">
+            <summary>
+            异常变量（可选）；为 null 时表示没有变量
+            </summary>
+        </member>
+        <member name="P:Game.ExpressJson.Common.Dto.CatchDto.Body">
+            <summary>
+            catch 子句体表达式
+            </summary>
+        </member>
+    </members>
+</doc>

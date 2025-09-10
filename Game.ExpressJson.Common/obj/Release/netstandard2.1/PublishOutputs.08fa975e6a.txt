@@ -1,0 +1,13 @@
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Release\netstandard2.1\publish\Game.ExpressJson.Common.dll
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Release\netstandard2.1\publish\Game.ExpressJson.Common.deps.json
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Release\netstandard2.1\publish\Game.ExpressJson.Common.pdb
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Release\netstandard2.1\publish\Microsoft.Bcl.AsyncInterfaces.dll
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Release\netstandard2.1\publish\System.Buffers.dll
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Release\netstandard2.1\publish\System.IO.Pipelines.dll
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Release\netstandard2.1\publish\System.Memory.dll
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Release\netstandard2.1\publish\System.Numerics.Vectors.dll
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Release\netstandard2.1\publish\System.Runtime.CompilerServices.Unsafe.dll
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Release\netstandard2.1\publish\System.Text.Encodings.Web.dll
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Release\netstandard2.1\publish\System.Text.Json.dll
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Release\netstandard2.1\publish\System.Threading.Tasks.Extensions.dll
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Release\netstandard2.1\publish\Game.ExpressJson.Common.xml

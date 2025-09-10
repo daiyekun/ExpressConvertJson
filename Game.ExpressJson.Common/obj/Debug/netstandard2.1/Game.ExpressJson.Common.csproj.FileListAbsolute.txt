@@ -1,0 +1,12 @@
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Debug\netstandard2.1\Game.ExpressJson.Common.deps.json
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Debug\netstandard2.1\Game.ExpressJson.Common.dll
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Debug\netstandard2.1\Game.ExpressJson.Common.pdb
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\bin\Debug\netstandard2.1\Game.ExpressJson.Common.xml
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\obj\Debug\netstandard2.1\Game.ExpressJson.Common.csproj.AssemblyReference.cache
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\obj\Debug\netstandard2.1\Game.ExpressJson.Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\obj\Debug\netstandard2.1\Game.ExpressJson.Common.AssemblyInfoInputs.cache
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\obj\Debug\netstandard2.1\Game.ExpressJson.Common.AssemblyInfo.cs
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\obj\Debug\netstandard2.1\Game.ExpressJson.Common.csproj.CoreCompileInputs.cache
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\obj\Debug\netstandard2.1\Game.ExpressJson.Common.dll
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\obj\Debug\netstandard2.1\Game.ExpressJson.Common.xml
+D:\woocodetest\ExpressionJSon\Game.ExpressJson.Common\obj\Debug\netstandard2.1\Game.ExpressJson.Common.pdb

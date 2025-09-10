@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <Nullable>enable</Nullable>
+	<GenerateDocumentationFile>true</GenerateDocumentationFile>
+	<LangVersion>9.0</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="9.0.8" />
+  </ItemGroup>
+
+	<PropertyGroup>
+		<!-- 包信息 -->
+		<PackageId>Dev.ExpressJson</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>dyk</Authors>
+		<Company>Dev</Company>
+		<Copyright>© Dev 2025</Copyright>
+		<Description>这是一个用于把Express转化成json json转化成表达式目录树类库</Description>
+		<PackageTags>example;demo;utility</PackageTags>
+
+		<!-- 发布相关 -->
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<!-- 编译时自动生成包 -->
+		<PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<!-- 使用标准许可证表达式 -->
+		<PackageProjectUrl>https://github.com/yourname/MyLibrary</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/daiyekun/ExpressConvertJson.git</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageReleaseNotes>初始版本发布。</PackageReleaseNotes>
+	</PropertyGroup>
+
+</Project>
