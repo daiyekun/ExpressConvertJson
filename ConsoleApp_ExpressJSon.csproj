@@ -11,4 +11,8 @@
     <PackageReference Include="Serialize.Linq" Version="4.0.167" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Game.ExpressJson.Common\Game.ExpressJson.Common.csproj" />
+  </ItemGroup>
+
 </Project>

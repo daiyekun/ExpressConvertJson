@@ -8,6 +8,7 @@
     ".NETCoreApp,Version=v9.0": {
       "ConsoleApp_ExpressJSon/1.0.0": {
         "dependencies": {
+          "Game.ExpressJson.Common": "1.0.0",
           "Serialize.Linq": "4.0.167"
         },
         "runtime": {
@@ -19,6 +20,18 @@
           "lib/net9.0/Serialize.Linq.dll": {
             "assemblyVersion": "4.0.167.0",
             "fileVersion": "4.0.167.0"
+          }
+        }
+      },
+      "System.Text.Json/9.0.8": {},
+      "Game.ExpressJson.Common/1.0.0": {
+        "dependencies": {
+          "System.Text.Json": "9.0.8"
+        },
+        "runtime": {
+          "Game.ExpressJson.Common.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
           }
         }
       }
@@ -36,6 +49,18 @@
       "sha512": "sha512-lKB6AlpsYsbhclymEWORtv0dQPJNvL1OCVI2k/XGBIsI30phEDYv9MqlmGTIvPtXYqhOFRq6EKXz//cLUWXp1g==",
       "path": "serialize.linq/4.0.167",
       "hashPath": "serialize.linq.4.0.167.nupkg.sha512"
+    },
+    "System.Text.Json/9.0.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mIQir9jBqk0V7X0Nw5hzPJZC8DuGdf+2DS3jAVsr6rq5+/VyH5rza0XGcONJUWBrZ+G6BCwNyjWYd9lncBu48A==",
+      "path": "system.text.json/9.0.8",
+      "hashPath": "system.text.json.9.0.8.nupkg.sha512"
+    },
+    "Game.ExpressJson.Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     }
   }
 }
